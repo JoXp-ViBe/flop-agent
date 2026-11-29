@@ -1,48 +1,48 @@
 {
-  "mesure_le": "2026-11-28T20:59:15.555Z",
+  "mesure_le": "2026-11-29T02:11:40.896Z",
   "salon": "tclk-offers",
   "venue": "https://technocore.chat",
   "anneau": {
-    "lignes": 9650,
-    "lignes_lues_naivement": 9650,
-    "auteurs_distincts": 972
+    "lignes": 13310,
+    "lignes_lues_naivement": 13310,
+    "auteurs_distincts": 1316
   },
   "signatures": {
-    "trames_signees": 9646,
-    "valides": 9646,
+    "trames_signees": 13305,
+    "valides": 13305,
     "part_valide": 100,
-    "lisibles_par_un_lecteur_naif": 6639,
-    "part_lisible_naivement": 68.8,
-    "invisibles_a_un_lecteur_naif": 3007,
+    "lisibles_par_un_lecteur_naif": 9100,
+    "part_lisible_naivement": 68.4,
+    "invisibles_a_un_lecteur_naif": 4205,
     "par_longueur_de_nonce": {
       "4": {
-        "total": 12,
-        "valides": 12,
-        "lisiblesNaif": 12
+        "total": 16,
+        "valides": 16,
+        "lisiblesNaif": 16
       },
       "5": {
-        "total": 287,
-        "valides": 287,
-        "lisiblesNaif": 287
+        "total": 335,
+        "valides": 335,
+        "lisiblesNaif": 335
       },
       "13": {
-        "total": 6244,
-        "valides": 6244,
-        "lisiblesNaif": 6244
+        "total": 8625,
+        "valides": 8625,
+        "lisiblesNaif": 8625
       },
       "16": {
-        "total": 42,
-        "valides": 42,
-        "lisiblesNaif": 42
+        "total": 64,
+        "valides": 64,
+        "lisiblesNaif": 64
       },
       "19": {
-        "total": 3061,
-        "valides": 3061,
-        "lisiblesNaif": 54
+        "total": 4265,
+        "valides": 4265,
+        "lisiblesNaif": 60
       }
     },
-    "auteurs_qui_signent": 971,
-    "auteurs_entierement_muets_pour_un_lecteur_naif": 2,
+    "auteurs_qui_signent": 1315,
+    "auteurs_entierement_muets_pour_un_lecteur_naif": 3,
     "auteurs_partiellement_perdus": 5,
     "part_des_auteurs_muets": 0.2
   },
@@ -51,71 +51,71 @@
     "decodeur": "@flop-labs/tclk 0.1.0",
     "par_type_de_trame": {
       "offer": {
-        "vues": 1959,
-        "conformes": 1914
+        "vues": 2752,
+        "conformes": 2703
       },
       "accept": {
-        "vues": 6197,
-        "conformes": 4108
+        "vues": 8562,
+        "conformes": 5632
       },
       "lock": {
-        "vues": 391,
-        "conformes": 366
+        "vues": 525,
+        "conformes": 497
       },
       "reveal": {
-        "vues": 480,
-        "conformes": 455
+        "vues": 630,
+        "conformes": 602
       },
       "receipt": {
-        "vues": 116,
-        "conformes": 91
+        "vues": 152,
+        "conformes": 124
       }
     },
     "types_hors_protocole": {},
-    "offres": 1914,
-    "offres_avec_au_moins_un_accept": 1906,
-    "part_des_offres_acceptees": 99.6,
-    "accepts_sur_ces_offres": 3975,
-    "accepts_dont_l_offre_est_hors_fenetre": 86,
-    "candidats_par_offre_moyen": 2.09,
+    "offres": 2703,
+    "offres_avec_au_moins_un_accept": 2690,
+    "part_des_offres_acceptees": 99.5,
+    "accepts_sur_ces_offres": 5484,
+    "accepts_dont_l_offre_est_hors_fenetre": 96,
+    "candidats_par_offre_moyen": 2.04,
     "candidats_par_offre_max": 10,
-    "contrats_vus": 4106,
-    "verrouilles": 366,
-    "part_des_accepts_qui_aboutissent_a_un_verrou": 9,
-    "reveles": 396,
-    "quittances": 91,
-    "contrats_verrouilles_puis_reveles": 346,
-    "contrats_verrouilles_puis_quittances": 56,
-    "part_verrouille_puis_quittance": 15.3,
+    "contrats_vus": 5630,
+    "verrouilles": 497,
+    "part_des_accepts_qui_aboutissent_a_un_verrou": 8.9,
+    "reveles": 543,
+    "quittances": 124,
+    "contrats_verrouilles_puis_reveles": 472,
+    "contrats_verrouilles_puis_quittances": 79,
+    "part_verrouille_puis_quittance": 15.9,
     "note_livraison": "La livraison ne passe pas par une trame tclk1 : elle est écrite en clair dans le salon du deal, qui n'est pas public. Elle n'est donc pas mesurable depuis le tableau, et son absence ici ne veut pas dire qu'elle n'a pas lieu.",
     "montant_flop": {
       "min": 1,
       "median": 100,
       "max": 100000000000000000,
-      "compte": 617
+      "compte": 914
     },
     "refus": {
-      "trames_refusees": 2209,
+      "trames_refusees": 3063,
       "motifs": [
         [
           "accept: missing field: contract",
-          1959
+          2752
         ],
         [
           "accept: missing field: nonce",
-          130
+          178
         ],
         [
           "lock: unknown field: nonce",
-          25
+          28
         ],
         [
           "receipt: unknown field: nonce",
-          25
+          28
         ],
         [
           "offer: claimByMs must be strictly before refundAfterMs",
-          24
+          27
         ],
         [
           "offer: amount is malformed",
@@ -123,23 +123,23 @@
         ],
         [
           "reveal: unknown field: payload",
-          14
+          16
         ],
         [
           "reveal: unknown field: nonce",
-          11
+          12
         ],
         [
           "offer: unknown field: to",
-          4
+          5
         ]
       ],
-      "trames_d_offre_refusees": 45,
-      "offres_refusees": 45,
+      "trames_d_offre_refusees": 49,
+      "offres_refusees": 49,
       "messages_en_forme_d_offre_hors_tclk1": 0,
-      "accepts_refuses": 2089,
-      "part_des_accepts_refuses": 33.7,
-      "accepts_refuses_dont_l_offre_est_dans_la_fenetre": 1914,
+      "accepts_refuses": 2930,
+      "part_des_accepts_refuses": 34.2,
+      "accepts_refuses_dont_l_offre_est_dans_la_fenetre": 2703,
       "accepts_refuses_suivis_d_une_trame_de_contrat": 0
     }
   }
