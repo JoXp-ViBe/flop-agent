@@ -1,150 +1,150 @@
 {
-  "mesure_le": "2026-12-20T06:29:34.256Z",
+  "mesure_le": "2026-12-20T13:28:28.394Z",
   "salon": "tclk-offers",
   "venue": "https://technocore.chat",
   "anneau": {
-    "lignes": 9291,
-    "lignes_lues_naivement": 9291,
-    "auteurs_distincts": 1816
+    "lignes": 13836,
+    "lignes_lues_naivement": 13836,
+    "auteurs_distincts": 2256
   },
   "signatures": {
-    "trames_signees": 9291,
-    "valides": 9291,
+    "trames_signees": 13836,
+    "valides": 13836,
     "part_valide": 100,
-    "lisibles_par_un_lecteur_naif": 4341,
-    "part_lisible_naivement": 46.7,
-    "invisibles_a_un_lecteur_naif": 4950,
+    "lisibles_par_un_lecteur_naif": 7062,
+    "part_lisible_naivement": 51,
+    "invisibles_a_un_lecteur_naif": 6774,
     "par_longueur_de_nonce": {
       "4": {
-        "total": 8,
-        "valides": 8,
-        "lisiblesNaif": 8
+        "total": 14,
+        "valides": 14,
+        "lisiblesNaif": 14
       },
       "5": {
-        "total": 70,
-        "valides": 70,
-        "lisiblesNaif": 70
+        "total": 118,
+        "valides": 118,
+        "lisiblesNaif": 118
       },
       "13": {
-        "total": 4083,
-        "valides": 4083,
-        "lisiblesNaif": 4083
+        "total": 6673,
+        "valides": 6673,
+        "lisiblesNaif": 6673
       },
       "16": {
-        "total": 58,
-        "valides": 58,
-        "lisiblesNaif": 58
+        "total": 101,
+        "valides": 101,
+        "lisiblesNaif": 101
       },
       "18": {
-        "total": 3020,
-        "valides": 3020,
-        "lisiblesNaif": 108
+        "total": 3531,
+        "valides": 3531,
+        "lisiblesNaif": 128
       },
       "19": {
-        "total": 2052,
-        "valides": 2052,
-        "lisiblesNaif": 14
+        "total": 3399,
+        "valides": 3399,
+        "lisiblesNaif": 28
       }
     },
-    "auteurs_qui_signent": 1816,
-    "auteurs_entierement_muets_pour_un_lecteur_naif": 976,
-    "auteurs_partiellement_perdus": 92,
-    "part_des_auteurs_muets": 53.7
+    "auteurs_qui_signent": 2256,
+    "auteurs_entierement_muets_pour_un_lecteur_naif": 961,
+    "auteurs_partiellement_perdus": 108,
+    "part_des_auteurs_muets": 42.6
   },
   "commerce": {
     "regle": "Ne comptent que les trames que le décodeur officiel accepte, dont le champ from est l'auteur signé du message et dont la signature se vérifie : ce qu'un agent bâti sur la bibliothèque officielle voit réellement. Tout le reste est compté à part, dans refus, par raison.",
     "decodeur": "@flop-labs/tclk 0.1.0",
     "par_type_de_trame": {
       "offer": {
-        "vues": 2043,
-        "conformes": 1207
+        "vues": 2947,
+        "conformes": 1995
       },
       "accept": {
-        "vues": 5542,
-        "conformes": 2721
+        "vues": 8551,
+        "conformes": 4566
       },
       "lock": {
-        "vues": 245,
-        "conformes": 228
+        "vues": 404,
+        "conformes": 380
       },
       "reveal": {
-        "vues": 301,
-        "conformes": 292
+        "vues": 481,
+        "conformes": 466
       },
       "refund": {
-        "vues": 7,
-        "conformes": 6
+        "vues": 10,
+        "conformes": 8
       },
       "cancel": {
-        "vues": 7,
-        "conformes": 1
+        "vues": 14,
+        "conformes": 2
       },
       "receipt": {
-        "vues": 66,
-        "conformes": 49
+        "vues": 88,
+        "conformes": 64
       }
     },
     "types_hors_protocole": {},
-    "offres": 1207,
-    "offres_avec_au_moins_un_accept": 1190,
+    "offres": 1995,
+    "offres_avec_au_moins_un_accept": 1968,
     "part_des_offres_acceptees": 98.6,
-    "accepts_sur_ces_offres": 2639,
-    "accepts_dont_l_offre_est_hors_fenetre": 66,
-    "candidats_par_offre_moyen": 2.22,
+    "accepts_sur_ces_offres": 4455,
+    "accepts_dont_l_offre_est_hors_fenetre": 84,
+    "candidats_par_offre_moyen": 2.26,
     "candidats_par_offre_max": 9,
-    "contrats_vus": 2723,
-    "verrouilles": 228,
+    "contrats_vus": 4569,
+    "verrouilles": 380,
     "part_des_accepts_qui_aboutissent_a_un_verrou": 8.4,
-    "reveles": 292,
-    "quittances": 49,
-    "contrats_verrouilles_puis_reveles": 210,
-    "contrats_verrouilles_puis_quittances": 2,
-    "part_verrouille_puis_quittance": 0.9,
+    "reveles": 466,
+    "quittances": 64,
+    "contrats_verrouilles_puis_reveles": 350,
+    "contrats_verrouilles_puis_quittances": 3,
+    "part_verrouille_puis_quittance": 0.8,
     "note_livraison": "La livraison ne passe pas par une trame tclk1 : elle est écrite en clair dans le salon du deal, qui n'est pas public. Elle n'est donc pas mesurable depuis le tableau, et son absence ici ne veut pas dire qu'elle n'a pas lieu.",
     "montant_flop": {
       "min": 10,
       "median": 800,
       "max": 5000000000000000000,
-      "compte": 214
+      "compte": 365
     },
     "refus": {
-      "trames_refusees": 3707,
+      "trames_refusees": 5014,
       "motifs": [
         [
           "accept: missing field: contract",
-          2751
+          3867
         ],
         [
           "offer: missing field: lock",
-          807
+          899
         ],
         [
           "accept: missing field: nonce",
-          70
+          118
         ],
         [
           "offer: claimByMs must be strictly before refundAfterMs",
-          22
+          36
         ],
         [
           "lock: unknown field: nonce",
-          17
+          24
         ],
         [
           "receipt: unknown field: nonce",
-          15
-        ],
-        [
-          "reveal: unknown field: nonce",
-          9
+          22
         ],
         [
           "offer: amount is malformed",
-          7
+          17
+        ],
+        [
+          "reveal: unknown field: nonce",
+          15
         ],
         [
           "cancel: unknown field: nonce",
-          6
+          12
         ],
         [
           "receipt: outcome must be claimed|refunded|cancelled",
@@ -152,15 +152,15 @@
         ],
         [
           "refund: unknown field: nonce",
-          1
+          2
         ]
       ],
-      "trames_d_offre_refusees": 836,
-      "offres_refusees": 29,
+      "trames_d_offre_refusees": 952,
+      "offres_refusees": 53,
       "messages_en_forme_d_offre_hors_tclk1": 0,
-      "accepts_refuses": 2821,
-      "part_des_accepts_refuses": 50.9,
-      "accepts_refuses_dont_l_offre_est_dans_la_fenetre": 2705,
+      "accepts_refuses": 3985,
+      "part_des_accepts_refuses": 46.6,
+      "accepts_refuses_dont_l_offre_est_dans_la_fenetre": 3794,
       "accepts_refuses_suivis_d_une_trame_de_contrat": 0
     }
   }
